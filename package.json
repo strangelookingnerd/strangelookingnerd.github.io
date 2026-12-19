@@ -14,10 +14,10 @@
   },
   "private": true,
   "dependencies": {
-    "@angular/common": "22.3.2",
-    "@angular/compiler": "22.3.2",
-    "@angular/core": "22.3.2",
-    "@angular/platform-browser": "22.3.2",
+    "@angular/common": "22.3.4",
+    "@angular/compiler": "22.3.4",
+    "@angular/core": "22.3.4",
+    "@angular/platform-browser": "22.3.4",
     "@tsparticles/angular": "4.6.0",
     "@tsparticles/engine": "4.6.0",
     "@tsparticles/slim": "4.6.0",
@@ -25,9 +25,9 @@
     "zone.js": "0.16.3"
   },
   "devDependencies": {
-    "@angular/build": "22.3.0",
-    "@angular/cli": "22.3.0",
-    "@angular/compiler-cli": "22.3.2",
+    "@angular/build": "22.3.2",
+    "@angular/cli": "22.3.2",
+    "@angular/compiler-cli": "22.3.4",
     "@types/jasmine": "7.0.0",
     "istanbul-lib-instrument": "6.0.3",
     "jasmine-core": "7.0.2",
